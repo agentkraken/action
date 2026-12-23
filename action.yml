@@ -1,0 +1,14 @@
+name: Run
+description: Execute workflow step and report result
+inputs:
+  action:
+    description: Repository reference
+    required: false
+    default: ''
+outputs:
+  response:
+    description: Step result
+    value: ${{ steps.exec.outputs.response }}
+runs:
+  using: node20
+  main: index.js
